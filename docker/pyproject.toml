@@ -26,7 +26,7 @@ prospector-profile-utils = "1.27.0"
 prospector-profile-duplicated = "1.12.0"
 types-pyyaml = "6.0.12.20261122"
 ruff = "0.17.6"
-pylint = "4.1.4"
+pylint = "4.1.5"
 
 [project]
 name = 'operator-shared-config-manager'

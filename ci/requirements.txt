@@ -1,4 +1,4 @@
-c2cciutils==1.7.5
+c2cciutils==1.8.1
 pytest==9.2.0
 pre-commit==4.7.0
 # To fix audit
